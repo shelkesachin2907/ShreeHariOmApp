@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Prepare preview
         run: mkdir public && cp app/src/main/assets/index.html public/index.html
       - uses: actions/upload-pages-artifact@v3
